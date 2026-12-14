@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.11] - 2026-12-14
+
+### Changed
+
+- Resolve the Revit API packages from central package versions matching the selected Revit configuration instead of floating `$(MajorRevitVersion).*` versions.
+
 ## [0.0.10] - 2026-10-15
 
 ### Added
