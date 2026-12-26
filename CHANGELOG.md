@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated `Microsoft.Extensions.DependencyInjection.Abstractions` and the test `Microsoft.Extensions.DependencyInjection` package to version 11.0.1.
+
 ## [0.0.11] - 2026-12-14
 
 ### Changed
