@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.13] - 2026-12-26
+
 ### Changed
 
 - Align the package version with the `0.0.13` toolkit release; no functional changes.
